@@ -4,8 +4,8 @@ use md5::{Digest, Md5};
 use anime_game_core::installer::downloader::Downloader;
 
 const LATEST_INFO: (&str, &str) = (
-    "d6f5922eaa438758ed928503265f9799",
-    "https://codeberg.org/mkrsym1/fpsunlock/releases/download/v1.2.1/fpsunlock.exe"
+    "c3d51167c95a06f4766da71e1fafdf48",
+    "https://codeberg.org/mkrsym1/fpsunlock/releases/download/v1.2.4/fpsunlock.exe"
 );
 
 #[derive(Debug, Clone, PartialEq, Eq)]
