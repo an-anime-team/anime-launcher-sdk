@@ -1,11 +1,13 @@
 [package]
 name = "anime-launcher-sdk"
-version = "1.36.12"
-authors = ["Nikita Podvirnyi <krypt0nn@vk.com>"]
-license = "GPL-3.0"
-readme = "README.md"
+version = "1.36.13"
+authors = [
+    "Nikita Podvirnyi <krypt0nn@vk.com>",
+    "@JohnTheCoolingFan <ivan8215145640@gmail.com>"
+]
+license = "GPL-3.0-or-later"
 repository = "https://github.com/an-anime-team/anime-launcher-sdk"
-edition = "2021"
+edition = "2024"
 publish = false
 
 [dependencies.anime-game-core]
